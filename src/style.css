@@ -1,0 +1,51 @@
+@import "tailwindcss";
+@import "./css/expose.css";
+
+@theme {
+  --color-primary: #ee6c4d;
+  --color-secondary: #628395;
+
+  --font-aggrabbah: "ClashDisplay-Bold";
+
+  --font-sans: "Expose-Regular", "ui-sans-serif", "system-ui", "-apple-system",
+    "system-ui", "Segoe UI", "Roboto", "Helvetica Neue", "Arial", "Noto Sans",
+    "sans-serif", "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol",
+    "Noto Color Emoji";
+  --font-body: "Expose-Regular", "ui-sans-serif", "system-ui", "-apple-system",
+    "system-ui", "Segoe UI", "Roboto", "Helvetica Neue", "Arial", "Noto Sans",
+    "sans-serif", "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol",
+    "Noto Color Emoji";
+  --font-mono: "Expose-Regular", "ui-monospace", "SFMono-Regular", "Menlo",
+    "Monaco", "Consolas", "Liberation Mono", "Courier New", "monospace";
+}
+
+:root {
+  --color-bg: #2a2d34;
+  --color-bg-alt: #272838;
+
+  --color-surface: #fdecef;
+
+  --color-text: #ffffff;
+  --color-text-secondary: #628395;
+}
+
+/* Optional: dark mode class system */
+.dark {
+  --color-bg: #272838;
+  --color-bg-alt: #2a2d34;
+}
+
+.hero-border {
+  --border-progress: 0%;
+  position: relative;
+  border: 2px solid transparent;
+  border-radius: 1.5rem;
+  background:
+    linear-gradient(var(--color-bg), var(--color-bg)) padding-box,
+    conic-gradient(from -69deg at 50% 50%,
+      #ee6c4d 0%,
+      #ee6c4d var(--border-progress),
+      transparent var(--border-progress),
+      transparent 100%
+    ) border-box;
+}
